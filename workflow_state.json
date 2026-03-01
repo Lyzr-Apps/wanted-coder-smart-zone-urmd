@@ -1,0 +1,14 @@
+{
+  "agents": {
+    "portfolio_intel_agent": {
+      "agent_id": "69a3b4217eac7fea2082388d",
+      "name": "Portfolio Intel Agent",
+      "type": "single",
+      "has_knowledge_base": true,
+      "rag_id": "69a3b40f00c2d274880f7f86"
+    }
+  },
+  "workflow": {
+    "created": true
+  }
+}

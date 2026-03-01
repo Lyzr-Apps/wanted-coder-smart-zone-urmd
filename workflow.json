@@ -1,0 +1,32 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "Visitor Chat Message",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "portfolio_intel_agent",
+      "type": "Agent",
+      "label": "Portfolio Intel Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Chat Response",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "portfolio_intel_agent"
+    },
+    {
+      "source": "portfolio_intel_agent",
+      "target": "output_node"
+    }
+  ]
+}

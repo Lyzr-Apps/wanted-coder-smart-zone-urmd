@@ -1,0 +1,18 @@
+{
+  "agent_name": "Portfolio Intel Agent",
+  "agent_id": "69a3b4217eac7fea2082388d",
+  "description": "Answers visitor questions about the developer's skills, experience, projects, availability, and background by searching portfolio content KB. Responds in a lightly themed \"case file\" tone while keeping answers clear and informative.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "response": "string",
+    "confidence": "string",
+    "sources_used": "string"
+  },
+  "example_response": {
+    "response": "The agent's themed response to the visitor's question",
+    "confidence": "How confident the agent is in the answer: high, medium, or low",
+    "sources_used": "Which portfolio sections were referenced"
+  }
+}
